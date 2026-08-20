@@ -1,8 +1,17 @@
 # Cistern Water Monitoring System
 
+<p align="center">
+  <img src="Photos/Device.png" alt="Device Exterior" width="45%">
+  <img src="Photos/Internals.png" alt="Device Internals" width="45%">
+</p>
+
 A Raspberry Pi-based water level monitoring and notification system using the PiCamera and a Flask web interface. 
 
 This project allows you to visually inspect the water level in your cistern remotely. It captures images using a Raspberry Pi camera module, provides a web gallery to view past captures, and can send alerts or requested images via Email and SMS text messages.
+
+<p align="center">
+  <img src="Photos/Example-Reading.jpg" alt="Example Cistern Reading" width="80%">
+</p>
 
 ## Features
 
