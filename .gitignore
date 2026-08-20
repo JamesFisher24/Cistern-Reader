@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+config.json
+server.log
+email.txt
+phone.txt
+schedule.txt
+mobile_gateway.txt
+emailQueue.json
+website/static/photos/*
+!website/static/photos/.gitkeep
+website/static/siteCpature/*
+!website/static/siteCpature/.gitkeep

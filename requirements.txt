@@ -1,0 +1,4 @@
+Flask==3.0.3
+python-crontab==3.2.0
+RPi.GPIO==0.7.1
+picamera2

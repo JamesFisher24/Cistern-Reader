@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}mobile-provider{% endblock %}
+{% block content %}
+
+
+
+
+    <div class="container">
+        <br>
+        <form method="post">
+        <label for="Provider">Mobile Provider:</label>
+        <select id="Provider" name="Provider" class="form-control">
+            <option value="vtext.com" {% if provider == 'vtext.com' %}selected{% endif %} >Verizon</option>
+            <option value="txt.att.net" {% if provider == 'txt.att.net' %}selected{% endif %}>AT&T</option>
+            
+        </select>
+        <br>
+        <button type="submit" class="btn btn-primary">Update Provider</button>
+    </form>
+    </div>
+
+    
+
+
+
+
+
+{% endblock %}
