@@ -50,7 +50,7 @@ This project allows you to visually inspect the water level in your cistern remo
 Clone this project to your Raspberry Pi. It is designed to be placed in the `admin` user's home directory or another path you control.
 
 ```bash
-git clone <your-private-repo-url>
+git clone https://github.com/JamesFisher24/Cistern-Reader.git
 cd Cistern
 ```
 
