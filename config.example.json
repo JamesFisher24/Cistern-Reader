@@ -2,6 +2,6 @@
     "SMTP_EMAIL": "your_email@gmail.com",
     "SMTP_PASSWORD": "your_app_password",
     "FLASK_SECRET_KEY": "replace_this_with_a_random_string",
-    "ADMIN_NOTIFY_EMAIL": "your_fallback_phone@tmomail.net",
+    "SECONDARY_SMS_EMAIL": "your_secondary_phone@tmomail.net",
     "CRON_USER": "admin"
 }

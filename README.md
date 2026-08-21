@@ -65,7 +65,7 @@ nano config.json
 - `SMTP_EMAIL`: The Gmail address used to send alerts.
 - `SMTP_PASSWORD`: An App Password generated from your Google Account.
 - `FLASK_SECRET_KEY`: A random string for Flask session security.
-- `ADMIN_NOTIFY_EMAIL`: An optional fallback or admin email/MMS to always CC on alerts.
+- `SECONDARY_SMS_EMAIL`: An optional additional SMS email address (like `@tmomail.net`) that will receive text message notifications alongside the one configured in the UI.
 - `CRON_USER`: The system user whose crontab will be managed by the application (default is `"admin"`).
 
 ### 3. Install Dependencies

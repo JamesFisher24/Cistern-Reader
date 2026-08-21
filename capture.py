@@ -56,9 +56,9 @@ sms_recipients = []
 if phone and gateway:
     sms_recipients.append(f"{phone}@{gateway}")
 
-admin_email = config.get('ADMIN_NOTIFY_EMAIL', '')
-if admin_email:
-    sms_recipients.append(admin_email)
+secondary_sms = config.get('SECONDARY_SMS_EMAIL', '')
+if secondary_sms:
+    sms_recipients.append(secondary_sms)
 
 if sms_recipients:
     cistern_tools.send_email(sms_recipients, "Cistern reading", text, '')
