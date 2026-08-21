@@ -20,6 +20,23 @@ def gallery():
 
     return render_template('gallery.html', images=images)
 
+@views.route('/delete-image/<filename>', methods=['POST'])
+def delete_image(filename):
+    image_dir = os.path.join(BASE_DIR, 'website', 'static', 'photos')
+    filename = os.path.basename(filename)
+    file_path = os.path.join(image_dir, filename)
+    
+    if os.path.exists(file_path) and os.path.isfile(file_path):
+        try:
+            os.remove(file_path)
+            flash("Image deleted successfully.", category="success")
+        except Exception as e:
+            flash(f"Error deleting image: {e}", category="error")
+    else:
+        flash("Image not found.", category="error")
+        
+    return redirect(url_for('views.gallery'))
+
 @views.route('/config', methods=['GET', 'POST'])
 def config():
     email_path = os.path.join(BASE_DIR, 'email.txt')
